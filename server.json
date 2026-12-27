@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.drewwerd33/us-dev-oss-intel",
+  "title": "US Dev, Cybersecurity & OSS Registry Intel API",
+  "description": "Live NIST NVD CVEs, npm & PyPI package stats, Crates.io Rust crates & Docker Hub search via MCP.",
+  "repository": {
+    "url": "https://github.com/Drewwerd33/us-dev-oss-intel-api",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://us-dev-oss-intel-api.usb2bintel.workers.dev/mcp"
+    }
+  ]
+}
